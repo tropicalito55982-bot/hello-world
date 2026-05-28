@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Granobol.com | Anis verde de altura para exportacion</title>
+  <meta name="description" content="Granobol produce, acopia, seca, selecciona y embolsa anis verde boliviano de altura para exportacion a Brasil, Paraguay y Argentina.">
+  <meta property="og:title" content="Granobol.com | Anis verde boliviano de exportacion">
+  <meta property="og:description" content="Anis verde cultivado en altura, procesado en Santa Cruz y preparado para mercados internacionales.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="file:///C:/Users/USUARIO/Documents/TYC%202026/Grano%20Bol/Pagina%20Web/portada%20de%20grano%20bol.2.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2355643A'/%3E%3Cpath d='M18 35c10-17 23-17 28 0-8 3-18 3-28 0Z' fill='%23E9E1CF'/%3E%3Cpath d='M19 35c9-8 18-8 26 0' stroke='%23C89C3A' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --olive: #55643A;
+      --terracotta: #C65A3A;
+      --gold: #C89C3A;
+      --sand: #E9E1CF;
+      --coffee: #3E2E1E;
+      --cream: #FBF7EE;
+      --white: #FFFFFF;
+      --ink: #201812;
+      --muted: #7A6C5B;
+      --line: rgba(62, 46, 30, .16);
+      --shadow: 0 24px 70px rgba(62, 46, 30, .16);
+      --radius: 8px;
+      --radius-lg: 18px;
+      --max: 1180px;
+      --ease: 220ms ease;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(200, 156, 58, .22), transparent 34rem),
+        linear-gradient(180deg, #fffaf0 0%, var(--sand) 46%, #f7f0e2 100%);
+      line-height: 1.6;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .18;
+      background-image:
+        linear-gradient(rgba(62, 46, 30, .05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(62, 46, 30, .04) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(to bottom, #000, transparent 74%);
+      z-index: -1;
+    }
+
+    img,
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid rgba(198, 90, 58, .72);
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: min(calc(100% - 32px), var(--max));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(62, 46, 30, .12);
+      background: rgba(251, 247, 238, .88);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      color: var(--coffee);
+      letter-spacing: .02em;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--olive);
+      box-shadow: inset 0 0 0 3px rgba(255, 255, 255, .32);
+    }
+
+    .brand-mark svg {
+      width: 26px;
+      color: var(--sand);
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 20px;
+      color: var(--coffee);
+      font-size: .95rem;
+      font-weight: 650;
+    }
+
+    .nav-links a {
+      opacity: .78;
+      transition: opacity var(--ease), color var(--ease);
+    }
+
+    .nav-links a:hover {
+      color: var(--terracotta);
+      opacity: 1;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      padding: 12px 18px;
+      font-weight: 760;
+      line-height: 1;
+      cursor: pointer;
+      transition: transform var(--ease), box-shadow var(--ease), background var(--ease), border-color var(--ease);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      color: var(--white);
+      background: var(--terracotta);
+      box-shadow: 0 14px 30px rgba(198, 90, 58, .25);
+    }
+
+    .btn-primary:hover {
+      background: #ae4d32;
+    }
+
+    .btn-secondary {
+      color: var(--coffee);
+      background: rgba(255, 255, 255, .55);
+      border-color: rgba(62, 46, 30, .18);
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(85, 100, 58, .48);
+      box-shadow: 0 12px 28px rgba(62, 46, 30, .10);
+    }
+
+    .hero {
+      position: relative;
+      padding: clamp(42px, 7vw, 92px) 0 clamp(38px, 6vw, 82px);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: clamp(28px, 5vw, 58px);
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--olive);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 34px;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    h1,
+    h2,
+    h3,
+    .display {
+      margin: 0;
+      color: var(--coffee);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: .98;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      max-width: 11ch;
+      font-size: clamp(3.1rem, 12vw, 7.8rem);
+      font-weight: 500;
+    }
+
+    h2 {
+      max-width: 760px;
+      font-size: clamp(2.15rem, 5vw, 4.8rem);
+      font-weight: 500;
+    }
+
+    h3 {
+      font-size: clamp(1.25rem, 3vw, 1.8rem);
+      font-weight: 600;
+      line-height: 1.12;
+    }
+
+    .lead {
+      max-width: 640px;
+      margin: 22px 0 0;
+      color: #614c39;
+      font-size: clamp(1rem, 2vw, 1.2rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 30px;
+      max-width: 610px;
+    }
+
+    .stat {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px;
+      background: rgba(255, 255, 255, .42);
+    }
+
+    .stat strong {
+      display: block;
+      color: var(--olive);
+      font-size: clamp(1.25rem, 4vw, 2rem);
+      line-height: 1;
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 520px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: var(--coffee);
+      isolation: isolate;
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      min-height: 520px;
+      object-fit: cover;
+      object-position: center;
+      opacity: .96;
+    }
+
+    .hero-visual::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, transparent 35%, rgba(62, 46, 30, .72)),
+        linear-gradient(90deg, rgba(62, 46, 30, .24), transparent 54%);
+      z-index: 1;
+    }
+
+    .visual-card {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+      z-index: 2;
+      border: 1px solid rgba(255, 255, 255, .24);
+      border-radius: var(--radius);
+      padding: 18px;
+      color: var(--white);
+      background: rgba(62, 46, 30, .42);
+      backdrop-filter: blur(14px);
+    }
+
+    .visual-card strong {
+      display: block;
+      font-size: 1.05rem;
+    }
+
+    .visual-card span {
+      display: block;
+      margin-top: 6px;
+      color: rgba(255, 255, 255, .82);
+      font-size: .92rem;
+    }
+
+    .section {
+      padding: clamp(58px, 8vw, 104px) 0;
+    }
+
+    .section-muted {
+      background: rgba(255, 255, 255, .32);
+      border-block: 1px solid rgba(62, 46, 30, .10);
+    }
+
+    .section-head {
+      display: grid;
+      gap: 18px;
+      margin-bottom: clamp(30px, 5vw, 54px);
+    }
+
+    .section-head p {
+      max-width: 650px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.04rem;
+    }
+
+    .split {
+      display: grid;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .text-panel {
+      border-left: 4px solid var(--gold);
+      padding-left: clamp(18px, 4vw, 30px);
+    }
+
+    .text-panel p {
+      margin: 0;
+      color: #5d4a38;
+      font-size: clamp(1.05rem, 2vw, 1.2rem);
+    }
+
+    .values-grid,
+    .products-grid,
+    .markets-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .card {
+      position: relative;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, .52);
+      box-shadow: 0 14px 40px rgba(62, 46, 30, .08);
+      overflow: hidden;
+      transition: transform var(--ease), box-shadow var(--ease), border-color var(--ease);
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(198, 90, 58, .32);
+      box-shadow: 0 20px 54px rgba(62, 46, 30, .14);
+    }
+
+    .value-card {
+      padding: 22px;
+    }
+
+    .icon {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+      border-radius: 50%;
+      color: var(--coffee);
+      background: rgba(200, 156, 58, .22);
+    }
+
+    .icon svg {
+      width: 24px;
+    }
+
+    .value-card p,
+    .product-card p,
+    .market-card p {
+      margin: 12px 0 0;
+      color: var(--muted);
+    }
+
+    .process {
+      display: grid;
+      gap: 14px;
+      counter-reset: process;
+    }
+
+    .process-step {
+      counter-increment: process;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 16px;
+      align-items: start;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, .5);
+    }
+
+    .process-step::before {
+      content: counter(process, decimal-leading-zero);
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: var(--white);
+      font-weight: 800;
+      background: var(--olive);
+    }
+
+    .process-step h3 {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.2;
+    }
+
+    .process-step p {
+      margin: 8px 0 0;
+      color: var(--muted);
+    }
+
+    .product-card {
+      padding: 0;
+    }
+
+    .product-top {
+      min-height: 180px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 22px;
+      color: var(--white);
+      background:
+        radial-gradient(circle at top right, rgba(200, 156, 58, .42), transparent 12rem),
+        linear-gradient(135deg, var(--olive), var(--coffee));
+    }
+
+    .product-top[data-tone="terracotta"] {
+      background:
+        radial-gradient(circle at top right, rgba(233, 225, 207, .28), transparent 12rem),
+        linear-gradient(135deg, var(--terracotta), #7f3926);
+    }
+
+    .product-top[data-tone="gold"] {
+      color: var(--coffee);
+      background:
+        radial-gradient(circle at top right, rgba(255, 255, 255, .34), transparent 12rem),
+        linear-gradient(135deg, var(--gold), #e3bb58);
+    }
+
+    .weight {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(3rem, 10vw, 5.2rem);
+      line-height: .9;
+    }
+
+    .product-body {
+      padding: 22px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 22px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tag-list li {
+      border: 1px solid rgba(85, 100, 58, .22);
+      border-radius: 999px;
+      padding: 7px 10px;
+      color: var(--olive);
+      background: rgba(85, 100, 58, .08);
+      font-size: .82rem;
+      font-weight: 750;
+    }
+
+    .quality-band {
+      color: var(--white);
+      background:
+        linear-gradient(135deg, rgba(62, 46, 30, .92), rgba(85, 100, 58, .94)),
+        radial-gradient(circle at top right, rgba(200, 156, 58, .55), transparent 20rem);
+    }
+
+    .quality-band h2,
+    .quality-band h3 {
+      color: var(--sand);
+    }
+
+    .quality-band p,
+    .quality-band .section-head p {
+      color: rgba(255, 255, 255, .78);
+    }
+
+    .quality-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .quality-item {
+      border: 1px solid rgba(233, 225, 207, .18);
+      border-radius: var(--radius);
+      padding: 22px;
+      background: rgba(255, 255, 255, .08);
+    }
+
+    .quality-item strong {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--gold);
+      font-size: 1.2rem;
+    }
+
+    .market-card {
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 22px;
+      color: var(--white);
+      background: linear-gradient(180deg, rgba(62, 46, 30, .18), rgba(62, 46, 30, .88)), var(--olive);
+    }
+
+    .market-card:nth-child(2) {
+      background: linear-gradient(180deg, rgba(62, 46, 30, .12), rgba(62, 46, 30, .88)), var(--terracotta);
+    }
+
+    .market-card:nth-child(3) {
+      background: linear-gradient(180deg, rgba(62, 46, 30, .08), rgba(62, 46, 30, .88)), var(--gold);
+    }
+
+    .market-card h3,
+    .market-card p {
+      color: var(--white);
+    }
+
+    .contact-wrap {
+      display: grid;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .contact-box {
+      padding: clamp(24px, 5vw, 36px);
+      border-radius: var(--radius-lg);
+      color: var(--white);
+      background:
+        radial-gradient(circle at top right, rgba(200, 156, 58, .35), transparent 16rem),
+        linear-gradient(135deg, var(--terracotta), #8d3f2b);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-box h2 {
+      color: var(--white);
+    }
+
+    .contact-box p {
+      max-width: 620px;
+      color: rgba(255, 255, 255, .82);
+    }
+
+    .form {
+      display: grid;
+      gap: 12px;
+      padding: clamp(20px, 4vw, 28px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      background: rgba(255, 255, 255, .58);
+      box-shadow: 0 18px 48px rgba(62, 46, 30, .09);
+    }
+
+    .field {
+      display: grid;
+      gap: 6px;
+    }
+
+    .field label {
+      color: var(--coffee);
+      font-size: .9rem;
+      font-weight: 760;
+    }
+
+    .field input,
+    .field textarea,
+    .field select {
+      width: 100%;
+      border: 1px solid rgba(62, 46, 30, .18);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      color: var(--coffee);
+      background: rgba(255, 255, 255, .74);
+    }
+
+    .field textarea {
+      min-height: 108px;
+      resize: vertical;
+    }
+
+    .site-footer {
+      padding: 34px 0 90px;
+      color: rgba(62, 46, 30, .72);
+      border-top: 1px solid var(--line);
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .footer-grid strong {
+      display: block;
+      color: var(--coffee);
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 50;
+      width: 62px;
+      height: 62px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: var(--white);
+      background: #25D366;
+      box-shadow: 0 16px 36px rgba(37, 211, 102, .36);
+      animation: pulse 2.4s infinite;
+    }
+
+    .whatsapp-float svg {
+      width: 34px;
+      height: 34px;
+    }
+
+    .whatsapp-float::before {
+      content: "Hablamos?";
+      position: absolute;
+      right: 72px;
+      width: max-content;
+      max-width: 170px;
+      border-radius: 999px;
+      padding: 9px 12px;
+      color: var(--white);
+      background: var(--coffee);
+      font-size: .85rem;
+      font-weight: 750;
+      opacity: 0;
+      transform: translateX(8px);
+      pointer-events: none;
+      transition: opacity var(--ease), transform var(--ease);
+    }
+
+    .whatsapp-float:hover::before {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 600ms ease, transform 600ms ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes pulse {
+      0%,
+      100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.07);
+      }
+    }
+
+    @media (min-width: 760px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .hero-grid {
+        grid-template-columns: minmax(0, .95fr) minmax(340px, .85fr);
+      }
+
+      .hero-stats {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .section-head,
+      .split,
+      .contact-wrap,
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .values-grid,
+      .products-grid,
+      .markets-grid,
+      .quality-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .process {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .nav {
+        min-height: 68px;
+      }
+
+      .brand span {
+        max-width: 120px;
+        line-height: 1.05;
+      }
+
+      .nav-actions .btn-secondary {
+        display: none;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .nav-actions .btn {
+        width: auto;
+        padding-inline: 14px;
+      }
+
+      .hero-visual,
+      .hero-visual img {
+        min-height: 430px;
+      }
+
+      .hero-stats {
+        grid-template-columns: 1fr;
+      }
+
+      .whatsapp-float {
+        right: 16px;
+        bottom: 16px;
+        width: 56px;
+        height: 56px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav" aria-label="Navegacion principal">
+      <a class="brand" href="#inicio" aria-label="Granobol inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M24 5 27.9 17h12.6l-10.2 7.4 3.9 12L24 29l-10.2 7.4 3.9-12L7.5 17h12.6L24 5Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>Granobol.com</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Secciones">
+        <a href="#origen">Origen</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#productos">Productos</a>
+        <a href="#calidad">Calidad</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-secondary" href="#productos">Ver productos</a>
+        <a class="btn btn-primary" href="https://wa.me/59178003973?text=Hola%2C%20quiero%20informacion%20sobre%20la%20exportacion%20de%20anis%20verde%20de%20Granobol." target="_blank" rel="noopener">Cotizar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Anis verde boliviano de altura</p>
+          <h1>Agro Export Grano Bol</h1>
+          <p class="lead">Producimos, acopiamos, secamos, seleccionamos y embolsamos anis verde cultivado a mas de 1800 m s. n. m. para mercados internacionales.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contacto">Solicitar cotizacion</a>
+            <a class="btn btn-secondary" href="#proceso">Conocer el proceso</a>
+          </div>
+          <div class="hero-stats" aria-label="Indicadores de Granobol">
+            <div class="stat">
+              <strong>1800+</strong>
+              <span>m s. n. m. cultivo de altura</span>
+            </div>
+            <div class="stat">
+              <strong>3</strong>
+              <span>presentaciones de exportacion</span>
+            </div>
+            <div class="stat">
+              <strong>3</strong>
+              <span>mercados vecinos objetivo</span>
+            </div>
+            <div class="stat">
+              <strong>100%</strong>
+              <span>origen trazable</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-visual reveal">
+          <img src="file:///C:/Users/USUARIO/Documents/TYC%202026/Grano%20Bol/Pagina%20Web/portada%20de%20grano%20bol.2.png" width="1051" height="1496" alt="Portada visual de Agro Export Grano Bol con campo agricola al atardecer y anis verde">
+          <figcaption class="visual-card">
+            <strong>Desde Sucre hasta Santa Cruz, listo para exportar.</strong>
+            <span>Anis verde con aroma, sabor y color potenciados por el cultivo de altura.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="origen">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Origen y proposito</p>
+          <h2>Una empresa nacida para elevar el valor del anis boliviano.</h2>
+        </div>
+        <div class="text-panel reveal">
+          <p>Granobol se proyecta desde Saipina, Santa Cruz, con una cadena enfocada en el acopio y procesamiento del anis verde producido en zonas de altura de Sucre, Bolivia. La meta es entregar un grano aromatico, limpio y estable para compradores de Brasil, Paraguay y Argentina.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Diferenciales</p>
+            <h2>Altura, control y compromiso en cada lote.</h2>
+          </div>
+          <p>La calidad de exportacion no depende solo del producto. Tambien depende de trazabilidad, humedad controlada, empaque resistente y una vision social responsable.</p>
+        </div>
+
+        <div class="values-grid">
+          <article class="card value-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="m3 17 6-8 4 5 3-4 5 7H3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 6h.01" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Cultivo de altura</h3>
+            <p>El anis producido por encima de los 1800 metros desarrolla una identidad sensorial mas marcada: aroma intenso, sabor limpio y color atractivo.</p>
+          </article>
+
+          <article class="card value-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M7 7v12h10V7M9 7V5h6v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M9 11h6M9 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Seleccion y embolsado</h3>
+            <p>El grano se separa y prepara en presentaciones resistentes de doble funda, pensadas para transporte internacional.</p>
+          </article>
+
+          <article class="card value-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-4 7-11V5l-7-3-7 3v5c0 7 7 11 7 11Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Responsabilidad social</h3>
+            <p>La mision de la empresa prioriza la calidad del producto y el rechazo a la explotacion infantil dentro de su vision productiva.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="proceso">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Proceso productivo</p>
+            <h2>Del acopio al empaque, con control de exportacion.</h2>
+          </div>
+          <p>El sitio explica el flujo de trabajo de forma simple para que un comprador entienda rapidamente como se cuida el grano antes de salir al exterior.</p>
+        </div>
+
+        <div class="process">
+          <article class="process-step reveal">
+            <div>
+              <h3>Produccion y acopio</h3>
+              <p>Recepcion del anis verde proveniente de zonas productoras de altura, cuidando origen y trazabilidad.</p>
+            </div>
+          </article>
+          <article class="process-step reveal">
+            <div>
+              <h3>Secado industrial</h3>
+              <p>Uso de planta secadora para llevar el grano al punto de humedad adecuado para exportacion y consumo.</p>
+            </div>
+          </article>
+          <article class="process-step reveal">
+            <div>
+              <h3>Separacion y limpieza</h3>
+              <p>Clasificacion del grano para mejorar uniformidad, presentacion y consistencia en cada lote.</p>
+            </div>
+          </article>
+          <article class="process-step reveal">
+            <div>
+              <h3>Embolsado para exportacion</h3>
+              <p>Preparacion en doble funda, lista para clientes mayoristas y mercados internacionales.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="productos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Productos</p>
+            <h2>Tres presentaciones para diferentes necesidades comerciales.</h2>
+          </div>
+          <p>Las opciones estan pensadas para exportadores, distribuidores y compradores que requieren volumen o formatos comerciales mas pequenos.</p>
+        </div>
+
+        <div class="products-grid">
+          <article class="card product-card reveal">
+            <div class="product-top">
+              <span>Bolsa de exportacion</span>
+              <strong class="weight">50 kg</strong>
+            </div>
+            <div class="product-body">
+              <h3>Formato mayorista</h3>
+              <p>Presentacion ideal para pedidos de alto volumen y operaciones de exportacion recurrentes.</p>
+              <ul class="tag-list" aria-label="Caracteristicas bolsa 50 kg">
+                <li>Doble funda</li>
+                <li>Exportacion</li>
+                <li>Alto volumen</li>
+              </ul>
+              <a class="btn btn-primary product-quote" href="https://wa.me/59178003973?text=Hola%2C%20quiero%20cotizar%20anis%20verde%20Granobol%20en%20bolsa%20de%2050%20kg." target="_blank" rel="noopener">Cotizar 50 kg</a>
+            </div>
+          </article>
+
+          <article class="card product-card reveal">
+            <div class="product-top" data-tone="terracotta">
+              <span>Bolsa de exportacion</span>
+              <strong class="weight">25 kg</strong>
+            </div>
+            <div class="product-body">
+              <h3>Formato comercial</h3>
+              <p>Equilibrio entre volumen, maniobra logistica y facilidad de almacenamiento para distribuidores.</p>
+              <ul class="tag-list" aria-label="Caracteristicas bolsa 25 kg">
+                <li>Doble funda</li>
+                <li>Distribucion</li>
+                <li>Logistica agil</li>
+              </ul>
+              <a class="btn btn-primary product-quote" href="https://wa.me/59178003973?text=Hola%2C%20quiero%20cotizar%20anis%20verde%20Granobol%20en%20bolsa%20de%2025%20kg." target="_blank" rel="noopener">Cotizar 25 kg</a>
+            </div>
+          </article>
+
+          <article class="card product-card reveal">
+            <div class="product-top" data-tone="gold">
+              <span>Bolsa comercial</span>
+              <strong class="weight">1 kg</strong>
+            </div>
+            <div class="product-body">
+              <h3>Formato final</h3>
+              <p>Presentacion practica para venta comercial, muestras, introduccion de mercado o clientes especializados.</p>
+              <ul class="tag-list" aria-label="Caracteristicas bolsa 1 kg">
+                <li>Doble funda</li>
+                <li>Muestras</li>
+                <li>Retail</li>
+              </ul>
+              <a class="btn btn-primary product-quote" href="https://wa.me/59178003973?text=Hola%2C%20quiero%20cotizar%20anis%20verde%20Granobol%20en%20bolsa%20de%201%20kg." target="_blank" rel="noopener">Cotizar 1 kg</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quality-band" id="calidad">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Calidad y humedad</p>
+            <h2>Secado industrial para estabilidad y confianza.</h2>
+          </div>
+          <p>Granobol cuenta con una planta secadora industrial para preparar el grano con el punto de humedad adecuado para exportacion y consumo.</p>
+        </div>
+
+        <div class="quality-grid">
+          <article class="quality-item reveal">
+            <strong>Control de humedad</strong>
+            <p>El secado reduce riesgos de deterioro y ayuda a mantener el grano en condiciones estables durante transporte y almacenamiento.</p>
+          </article>
+          <article class="quality-item reveal">
+            <strong>Respaldo tecnico</strong>
+            <p>La operacion considera certificaciones y referencias tecnicas de industrias brasileras, chinas y alemanas vinculadas a equipos y control de proceso.</p>
+          </article>
+          <article class="quality-item reveal">
+            <strong>Producto exportable</strong>
+            <p>El empaque doble funda protege el anis verde y comunica una presentacion mas seria para compradores internacionales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Mercados objetivo</p>
+            <h2>Conectando Bolivia con paises vecinos.</h2>
+          </div>
+          <p>La pagina posiciona a Granobol como una empresa exportadora emergente con foco comercial en Brasil, Paraguay y Argentina.</p>
+        </div>
+
+        <div class="markets-grid">
+          <article class="card market-card reveal">
+            <h3>Brasil</h3>
+            <p>Mercado principal por cercania comercial y demanda regional de especias y granos.</p>
+          </article>
+          <article class="card market-card reveal">
+            <h3>Paraguay</h3>
+            <p>Destino natural para operaciones logisticas regionales y alianzas comerciales.</p>
+          </article>
+          <article class="card market-card reveal">
+            <h3>Argentina</h3>
+            <p>Mercado vecino con oportunidades para distribuidores y compradores especializados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="contacto">
+      <div class="container contact-wrap">
+        <div class="contact-box reveal">
+          <p class="eyebrow">Contacto comercial</p>
+          <h2>Solicita informacion para compras o exportacion.</h2>
+          <p>Cuéntanos que presentacion necesitas y hacia que mercado quieres exportar. El formulario prepara un mensaje directo para WhatsApp.</p>
+          <a class="btn btn-secondary" href="https://wa.me/59178003973?text=Hola%2C%20quiero%20informacion%20comercial%20sobre%20anis%20verde%20Granobol." target="_blank" rel="noopener">Escribir ahora</a>
+        </div>
+
+        <form class="form reveal" id="quoteForm">
+          <div class="field">
+            <label for="name">Nombre o empresa</label>
+            <input id="name" name="name" autocomplete="organization" placeholder="Ej. Importadora del Sur">
+          </div>
+          <div class="field">
+            <label for="product">Presentacion de interes</label>
+            <select id="product" name="product">
+              <option>Bolsa 50 kg</option>
+              <option>Bolsa 25 kg</option>
+              <option>Bolsa 1 kg</option>
+              <option>Quiero comparar opciones</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="market">Mercado destino</label>
+            <select id="market" name="market">
+              <option>Brasil</option>
+              <option>Paraguay</option>
+              <option>Argentina</option>
+              <option>Otro mercado</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" placeholder="Indica volumen aproximado, fecha o requisitos de compra."></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Preparar mensaje por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Granobol.com</strong>
+        <span>Anis verde boliviano de altura para exportacion.</span>
+      </div>
+      <div>
+        <strong>Ubicacion operativa</strong>
+        <span>Saipina, Santa Cruz de la Sierra, Bolivia.</span>
+      </div>
+      <div>
+        <strong>WhatsApp</strong>
+        <a href="https://wa.me/59178003973" target="_blank" rel="noopener">+591 78003973</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/59178003973?text=Hola%2C%20quiero%20informacion%20sobre%20la%20exportacion%20de%20anis%20verde%20de%20Granobol." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16.01 3.2A12.7 12.7 0 0 0 5.13 22.45L3.6 28.8l6.5-1.48A12.7 12.7 0 1 0 16.01 3.2Zm0 2.3a10.39 10.39 0 0 1 8.72 16.03 10.41 10.41 0 0 1-13.9 3.43l-.44-.26-3.82.87.9-3.7-.3-.47A10.4 10.4 0 0 1 16.01 5.5Zm-4.06 4.95c-.22 0-.58.08-.88.42-.3.34-1.16 1.13-1.16 2.76 0 1.63 1.19 3.2 1.35 3.42.16.22 2.29 3.67 5.66 5 .7.28 1.25.44 1.68.56.7.22 1.34.18 1.84.11.56-.08 1.74-.71 1.98-1.4.25-.68.25-1.27.18-1.4-.08-.12-.27-.2-.58-.35-.3-.15-1.74-.86-2.01-.95-.27-.1-.47-.15-.67.15-.2.3-.77.95-.95 1.15-.17.2-.35.22-.65.08-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.47.13-.62.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.5-.5-.67-.5h-.57Z"/>
+    </svg>
+  </a>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Granobol",
+      "url": "https://granobol.com",
+      "description": "Empresa boliviana dedicada a producir, acopiar, secar, seleccionar y embolsar anis verde de altura para exportacion.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Saipina",
+        "addressRegion": "Santa Cruz",
+        "addressCountry": "BO"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+59178003973",
+        "contactType": "sales",
+        "areaServed": ["BR", "PY", "AR", "BO"],
+        "availableLanguage": ["Spanish"]
+      }
+    }
+  </script>
+
+  <script>
+    const revealItems = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.16 });
+
+      revealItems.forEach((item) => observer.observe(item));
+    } else {
+      revealItems.forEach((item) => item.classList.add("is-visible"));
+    }
+
+    document.getElementById("quoteForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const form = event.currentTarget;
+      const name = form.name.value.trim() || "una empresa interesada";
+      const product = form.product.value;
+      const market = form.market.value;
+      const message = form.message.value.trim();
+      const text = `Hola, soy ${name}. Quiero informacion comercial sobre anis verde Granobol. Presentacion: ${product}. Mercado destino: ${market}.${message ? " Detalle: " + message : ""}`;
+
+      window.open(`https://wa.me/59178003973?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
